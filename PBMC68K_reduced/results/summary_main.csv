@@ -1,0 +1,4 @@
+method,comparison_setting,runs,ari_mean,ari_std,nmi_mean,nmi_std,silhouette_mean,silhouette_std,n_clusters_mean,n_clusters_std,runtime_seconds_mean,runtime_seconds_std
+kmeans,K=10,10,0.4791,0.0171,0.6478,0.002,0.2264,0.0124,10.0,0.0,0.0463,0.0067
+leiden,resolution=0.75,10,0.4347,0.0247,0.6332,0.0035,0.188,0.0099,10.0,0.0,0.0157,0.0018
+sc3s,K=10,10,0.3951,0.0449,0.6049,0.0169,0.1648,0.0205,10.0,0.0,0.6702,0.0838

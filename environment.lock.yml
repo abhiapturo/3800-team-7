@@ -321,4 +321,3 @@ dependencies:
       - numpy==1.26.4
       - sc3s==0.1.1
       - zarr==3.1.5
-prefix: /home/whw24002/miniforge3/envs/3800-team-7
